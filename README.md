@@ -21,3 +21,35 @@ It retrieves relevant context documents and generates precise, context-aware ans
    ```bash
    git clone https://github.com/shalz510/RAG.git
    cd RAG
+Create a virtual environment:
+
+python -m venv venv
+venv\Scripts\activate
+
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+
+Run the project:
+
+streamlit run app.py
+
+📄 License
+
+This project is for educational purposes only.
+
+
+Save the file as **`README.md`** inside your main project folder.
+
+---
+
+## 🧾 Step 2: Add and commit the README
+In the same terminal:
+
+```bash
+git add README.md
+git commit -m "Added README file"
+git push origin main
+
